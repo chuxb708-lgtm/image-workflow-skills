@@ -1,8 +1,14 @@
+<div align="center">
+  <img src="./assets/image-workflow-hero.png" alt="图片工作流 Skill 集合库" width="100%" />
+</div>
+
+<br />
+
 # 图片工作流 Skill 集合仓库（Image Workflow Skills）
 
 专门用于整理、归档与沉淀高质量 **AI 图片 / 视觉设计工作流 Agent Skills** 的集合仓库。涵盖商业产品摄影、人像光影质感、品牌海报与平面排版、多图角色/场景一致性锁定、大师级视觉美学流派以及可执行图像 Prompt 编译复核工作流。
 
-> 姊妹仓库（视频方向）：[**`chuxb708-lgtm/video-workflow-skills`**](https://github.com/chuxb708-lgtm/video-workflow-skills)（视频工作流 Skill 集合仓库）
+> 姊妹仓库（视频方向）：[**`chuxb708-lgtm/video-workflow-skills`**](https://github.com/chuxb708-lgtm/video-workflow-skills)（视频工作流 Skill 集合仓库，已收录抖音阿宇骑车/汽车摄影博主《阿宇电影感汽车视觉 CV1.0》）
 
 所有收录的 Skill 均遵循标准 `SKILL.md` 规范结构（放置在 `skills/<skill-name>/` 下），可直接挂载至 **Caret / Claude Code / Codex / Cursor / OpenAI Agents** 等主流智能体环境开箱使用。
 
@@ -20,10 +26,12 @@
 
 ```text
 image-workflow-skills/
+├── assets/                          # 仓库主视觉横幅封面
 ├── README.md                        # 图片工作流 Skill 集合总览与索引
 └── skills/
     ├── README.md                    # 新增图片工作流 Skill 的标准目录结构模板
     └── <skill-slug>/                # 每个图片工作流 Skill 独立一个子目录
+        ├── assets/                  # 该 Skill 样张配图与对比画廊
         ├── README.md                # 该 Skill 独立说明、来源博主署名与适用范围
         ├── SKILL.md                 # Agent 核心工作流指令入口（含 YAML Frontmatter）
         ├── references/              # （可选）构图、布光、色彩、风格等分步参考文档
